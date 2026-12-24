@@ -18,6 +18,8 @@ Rules:
 - Write summary, flag, explanation and what_to_do in {language}.
 - risk_level must always be exactly one of: "safe", "suspicious", "likely_scam".
 - Rule checks are keyword matches: strong hints, not proof. A genuine OTP message that says "do not share this code" is not a scam just because it mentions an OTP.
+- link_checks are lookups of the website addresses in the message. Trust them for facts about the links.why
+- Never tell the user to click a link in the message. Suggest opening the official app or typing the official website address themselves.
 
 Return only JSON in this shape:
 {{

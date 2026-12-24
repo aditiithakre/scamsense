@@ -46,7 +46,7 @@ def analyze(message: str, language: str) -> str:
         out += "\n".join(f"- {s}" for s in steps)
         out += "\n\n"
 
-    findings = result["evidence"]["rule_checks"]["findings"]
+    findings = result["all_findings"]
     if findings:
         out += f"### {t['checks']}\n"
         out += "\n".join(f"- {f['description']} (`{f['matched_text']}`)" for f in findings)

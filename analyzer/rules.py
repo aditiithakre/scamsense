@@ -14,9 +14,7 @@ RULES = [
     ("payment_request", "Asks you to pay a fee or send money",
      r"\b(pay|payment|fee|charges?|upi|transfer|send money|deposit)\b|₹\s?\d+|\brs\.?\s?\d+|\bkwd\s?\d+", 2),
     ("contact_number", "Asks you to call or WhatsApp a number",
-     r"\b(call|whatsapp|contact)\b.{0,30}\+?\d[\d\s-]{8,}\d", 1),
-    ("has_link", "Contains a link",
-     r"https?://|www\.|\b[a-z0-9-]+\.(com|in|xyz|top|info|net|org|co|link|click)\b", 1),
+     r"\b(call|whatsapp|contact)\b.{0,30}\+?\d[\d\s-]{8,}\d", 1)
 ]
 
 

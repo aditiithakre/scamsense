@@ -1,0 +1,193 @@
+[
+    {
+        "brand": "SBI",
+        "domains": [
+            "sbi.co.in",
+            "onlinesbi.sbi"
+        ],
+        "keywords": [
+            "sbi"
+        ]
+    },
+    {
+        "brand": "HDFC Bank",
+        "domains": [
+            "hdfcbank.com"
+        ],
+        "keywords": [
+            "hdfc"
+        ]
+    },
+    {
+        "brand": "ICICI Bank",
+        "domains": [
+            "icicibank.com"
+        ],
+        "keywords": [
+            "icici"
+        ]
+    },
+    {
+        "brand": "Axis Bank",
+        "domains": [
+            "axisbank.com"
+        ],
+        "keywords": [
+            "axisbank"
+        ]
+    },
+    {
+        "brand": "Kotak Bank",
+        "domains": [
+            "kotak.com"
+        ],
+        "keywords": [
+            "kotak"
+        ]
+    },
+    {
+        "brand": "Paytm",
+        "domains": [
+            "paytm.com"
+        ],
+        "keywords": [
+            "paytm"
+        ]
+    },
+    {
+        "brand": "PhonePe",
+        "domains": [
+            "phonepe.com"
+        ],
+        "keywords": [
+            "phonepe"
+        ]
+    },
+    {
+        "brand": "Amazon",
+        "domains": [
+            "amazon.in",
+            "amazon.com"
+        ],
+        "keywords": [
+            "amazon"
+        ]
+    },
+    {
+        "brand": "Flipkart",
+        "domains": [
+            "flipkart.com"
+        ],
+        "keywords": [
+            "flipkart"
+        ]
+    },
+    {
+        "brand": "India Post",
+        "domains": [
+            "indiapost.gov.in"
+        ],
+        "keywords": [
+            "indiapost"
+        ]
+    },
+    {
+        "brand": "Income Tax Dept",
+        "domains": [
+            "incometax.gov.in"
+        ],
+        "keywords": [
+            "incometax"
+        ]
+    },
+    {
+        "brand": "KNET",
+        "domains": [
+            "knet.com.kw"
+        ],
+        "keywords": [
+            "knet"
+        ]
+    },
+    {
+        "brand": "National Bank of Kuwait",
+        "domains": [
+            "nbk.com"
+        ],
+        "keywords": [
+            "nbk"
+        ]
+    },
+    {
+        "brand": "Kuwait Finance House",
+        "domains": [
+            "kfh.com"
+        ],
+        "keywords": [
+            "kfh"
+        ]
+    },
+    {
+        "brand": "Aramex",
+        "domains": [
+            "aramex.com"
+        ],
+        "keywords": [
+            "aramex"
+        ]
+    },
+    {
+        "brand": "DHL",
+        "domains": [
+            "dhl.com"
+        ],
+        "keywords": [
+            "dhl"
+        ]
+    },
+    {
+        "brand": "FedEx",
+        "domains": [
+            "fedex.com"
+        ],
+        "keywords": [
+            "fedex"
+        ]
+    },
+    {
+        "brand": "WhatsApp",
+        "domains": [
+            "whatsapp.com"
+        ],
+        "keywords": [
+            "whatsapp"
+        ]
+    },
+    {
+        "brand": "Netflix",
+        "domains": [
+            "netflix.com"
+        ],
+        "keywords": [
+            "netflix"
+        ]
+    },
+    {
+        "brand": "Apple",
+        "domains": [
+            "apple.com"
+        ],
+        "keywords": [
+            "apple"
+        ]
+    },
+    {
+        "brand": "Microsoft",
+        "domains": [
+            "microsoft.com"
+        ],
+        "keywords": [
+            "microsoft"
+        ]
+    }
+]

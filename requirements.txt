@@ -1,0 +1,5 @@
+gradio
+google-genai
+python-dotenv
+tldextract
+rapidfuzz

@@ -17,6 +17,7 @@ Rules:
 - Use short, simple sentences that a 60-year-old could follow.
 - Write summary, flag, explanation and what_to_do in {language}.
 - risk_level must always be exactly one of: "safe", "suspicious", "likely_scam".
+- Rule checks are keyword matches: strong hints, not proof. A genuine OTP message that says "do not share this code" is not a scam just because it mentions an OTP.
 
 Return only JSON in this shape:
 {{

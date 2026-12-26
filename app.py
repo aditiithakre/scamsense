@@ -1,4 +1,4 @@
-import gradio as gr
+import os 
 
 from analyzer.pipeline import analyze_message
 
@@ -65,4 +65,4 @@ with gr.Blocks(title="ScamSense") as demo:
     button.click(analyze, inputs=[message, language], outputs=output)
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))

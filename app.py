@@ -1,5 +1,7 @@
 import os 
 
+import gradio as gr
+
 from analyzer.pipeline import analyze_message
 
 TEXT = {

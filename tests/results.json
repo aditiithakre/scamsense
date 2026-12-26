@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "2",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "3",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "4",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "5",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "6",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "7",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "8",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "9",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "10",
+    "label": "scam",
+    "predicted": "likely_scam",
+    "correct": true
+  },
+  {
+    "id": "11",
+    "label": "genuine",
+    "predicted": "error",
+    "correct": false
+  },
+  {
+    "id": "12",
+    "label": "genuine",
+    "predicted": "safe",
+    "correct": true
+  },
+  {
+    "id": "13",
+    "label": "genuine",
+    "predicted": "safe",
+    "correct": true
+  },
+  {
+    "id": "14",
+    "label": "genuine",
+    "predicted": "safe",
+    "correct": true
+  },
+  {
+    "id": "15",
+    "label": "genuine",
+    "predicted": "safe",
+    "correct": true
+  }
+]

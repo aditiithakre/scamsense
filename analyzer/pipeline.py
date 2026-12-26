@@ -34,9 +34,9 @@ def analyze_message(message: str, language: str) -> dict:
 
     try:
         result = explain(message, language, evidence)
-    except Exception:  # every Gemini model failed: fall back to the checks alone
+    except Exception as e:  # every Gemini model failed: fall back to the checks alone
+        print(f"Gemini unavailable, using rules-only verdict: {e}")
         result = _rules_only_result(all_findings, level)
-    # Safety net: if the checks are very confident it's a scam, never show "safe".
     if level == "likely_scam" and result.get("risk_level") == "safe":
         result["risk_level"] = "suspicious"
 
